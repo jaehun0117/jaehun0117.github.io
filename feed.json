@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T07:24+09:00",
+  "updated": "2026-12-11T07:35+09:00",
   "items": [
     {
       "id": "kosaf-2027-1-national-1st",
@@ -224,6 +224,20 @@
       "memo": "부산 BEXCO 제1전시장 1~3홀·컨벤션홀. 참관 사전등록 기간·학생 참관 조건·관람 시간·주최 기관 정식 명칭 미확인.",
       "source": "DSK 공식 홈페이지 https://www.droneshowkorea.com/",
       "foundAt": "2026-12-09"
+    },
+    {
+      "id": "ask-2027-ai-co-scientist",
+      "title": "ASK 2027 (AI Co-Scientist Challenge Korea 2027) 참가팀 모집",
+      "category": "경진대회",
+      "org": "과학기술정보통신부 · 주관 한국과학기술연구원·국가과학기술연구회 국가과학AI연구센터",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218306",
+      "start": "2026-12-11",
+      "deadline": "2027-01-07",
+      "event": "",
+      "eventEnd": "",
+      "memo": "AI로 실제 과학 문제를 푸는 대회. 트랙1: 바이오·반도체·산업공학·소재·수학·신약 6개 분야 대학 센터 출제 문제를 AI로 풀어 결과·활용 과정 제출. 트랙2: 연구자+AI전문가 팀의 연구용 AI 에이전트 개발. 최종 16팀에 상금 총 3,200만원. 참가 자격(대학생·학부생 참가 가능 여부)·팀 구성·마감 시각·신청 사이트·본선 일정은 미확인 — 연구자 중심 대회일 수 있으니 공식 공고 확인 필요.",
+      "source": "AI타임스 2026-12-10 https://www.aitimes.com/news/articleView.html?idxno=218306",
+      "foundAt": "2026-12-11"
     }
   ]
 }
