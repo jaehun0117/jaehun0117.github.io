@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T07:40+09:00",
+  "updated": "2026-12-21T07:40+09:00",
   "items": [
     {
       "id": "kosaf-2027-1-national-1st",
@@ -27,48 +27,6 @@
       "eventEnd": "",
       "memo": "국가장학금 1차 신청 기간에 함께 신청 가능(교내외 근로 + 장학금). 마감 시각은 국가장학금과 같다고 보고 넣었으니 재단 공지로 확인.",
       "source": "시사코리아 2026-11-23 http://www.sisakorea.kr/100715",
-      "foundAt": "2026-11-27"
-    },
-    {
-      "id": "mobis-robotics-challenge-2027",
-      "title": "2027 MOBIS Robotics Challenge (그리퍼 설계·제작 로봇 경진대회)",
-      "category": "경진대회",
-      "org": "현대모비스",
-      "url": "https://mobis-robotics-challenge.com/",
-      "start": "2026-11-09",
-      "deadline": "2026-12-04 17:00",
-      "event": "",
-      "eventEnd": "",
-      "memo": "로보틱스에 관심 있는 국내 대학(원) 재학생, 졸업생 불가. 3인 1팀 권장(팀 대표 1인 신청). 과제: 파지 미션용 그리퍼 설계·제작·조작, 총상금 4,500만원. 본선 진출 팀 발표 2026년 12월 → 온라인 사전학습 2027년 1월 → 집중교육(5일)·제작·본선 2027년 2월(서울대). 본선 정확한 날짜는 미확인. 지원: 공식 홈페이지 우측 상단 '참가 지원하기'.",
-      "source": "서울대 기계공학부 공지(현대모비스 모집, 2026-11-12) https://me.snu.ac.kr/%ec%b7%a8%ec%97%85-%eb%b0%8f-%ed%99%8d%eb%b3%b4/?mod=document&uid=22459",
-      "foundAt": "2026-11-27"
-    },
-    {
-      "id": "kinpex-siif-2026",
-      "title": "2026 대한민국발명특허대전 · 서울국제발명전시회",
-      "category": "전시회",
-      "org": "지식재산처 · 한국발명진흥회",
-      "url": "https://www.coex.co.kr/event/full-schedules/",
-      "start": "",
-      "deadline": "",
-      "event": "2026-12-02",
-      "eventEnd": "2026-12-05",
-      "memo": "서울 코엑스 C홀. 같은 기간 상표·디자인권展도 함께 열림.",
-      "source": "KMJ 2026-11 https://www.kmjournal.net/news/articleView.html?idxno=14325",
-      "foundAt": "2026-11-27"
-    },
-    {
-      "id": "kspe-2026-fall",
-      "title": "한국정밀공학회 2026 추계학술대회",
-      "category": "전시회",
-      "org": "한국정밀공학회",
-      "url": "https://www.ceco.co.kr/",
-      "start": "",
-      "deadline": "",
-      "event": "2026-12-02",
-      "eventEnd": "2026-12-05",
-      "memo": "창원컨벤션센터(CECO) 컨벤션홀·회의실. 학술대회라 청강·등록 조건은 학회 공지로 확인.",
-      "source": "창원컨벤션센터 일정 안내 https://www.ceco.co.kr/",
       "foundAt": "2026-11-27"
     },
     {
@@ -336,6 +294,34 @@
       "memo": "서울 코엑스 전관(A~D홀)·THE PLATZ·그랜드볼룸. 공장자동화·머신비전·로봇·AI Factory. 사전등록 페이지 https://www.automationworld.co.kr/tickets/2661 — 관람료·사전등록 마감·학생 조건·관람 시간 미확인. 개강(3월 초)과 겹침.",
       "source": "AW 2027 공식 전시회 개요 https://www.automationworld.co.kr/overview-exhibition?hl=ko",
       "foundAt": "2026-12-18"
+    },
+    {
+      "id": "deepx-npu-physical-ai-challenge-2027",
+      "title": "DEEPX NPU Physical AI Challenge 2027 (대학생 피지컬 AI 경진대회)",
+      "category": "경진대회",
+      "org": "딥엑스 · 한국AI반도체팹리스산업협회 · 서울대 AI반도체대학원사업단",
+      "url": "https://daily.hankooki.com/news/articleView.html?idxno=1435949",
+      "start": "2026-12-28",
+      "deadline": "2027-01-08 18:00",
+      "event": "2027-01-22",
+      "eventEnd": "2027-03-18",
+      "memo": "국내외 대학 학부생·대학원생·휴학생·졸업예정자, 개인 또는 5인 이하 팀. 트랙: 영상 인식 / 언어모델·비전언어모델 중 택1. 본선 50팀 발표·개발키트(Raspberry Pi 5 + 딥엑스 NPU) 발송 2027-01-20, 1/22 개발 착수, 약 40일 개발 후 결선, 시상식 2027-03-18(eventEnd). SDK·예제 모델·멘토링 지원. 현금 상금 규모·신청 사이트 주소는 기사에 없어 미확인.",
+      "source": "데일리한국 2026-12-16 https://daily.hankooki.com/news/articleView.html?idxno=1435949",
+      "foundAt": "2026-12-21"
+    },
+    {
+      "id": "robotech-physical-ai-show-2027",
+      "title": "2027 로보테크 & 피지컬AI쇼 (Robot Tech & Physical AI Show)",
+      "category": "전시회",
+      "org": "엑스포럼 · 로봇신문(irobotnews)",
+      "url": "https://smarttechkorea.com/robottechphysicalaishow",
+      "start": "",
+      "deadline": "",
+      "event": "2027-06-02 10:00",
+      "eventEnd": "2027-06-04 17:00",
+      "memo": "서울 코엑스 A홀, 10:00~17:00(입장 마감 16:30). AI&Data Center·Smart Tech·AI Factory Show 등 동시 개최. 참관 사전등록 기간·관람료·학생 조건은 미확인(관람 문의 02-6000-7717). 학기 중 행사.",
+      "source": "스마트테크코리아 공식 페이지 https://smarttechkorea.com/robottechphysicalaishow",
+      "foundAt": "2026-12-21"
     }
   ]
 }
