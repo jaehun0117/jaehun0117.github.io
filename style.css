@@ -1,0 +1,7 @@
+/* 디자인은 나중에. 읽기 편한 최소 설정만 */
+body { font-family: system-ui, sans-serif; line-height: 1.6; margin: 0; }
+main { max-width: 720px; margin: 0 auto; padding: 24px 16px; overflow-wrap: anywhere; }
+h3 { margin-bottom: 0; }
+article p { margin: 0; }
+.period { color: #666; }
+@media print { #print { display: none; } }
