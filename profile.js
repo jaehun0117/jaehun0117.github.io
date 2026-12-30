@@ -18,21 +18,22 @@ const PROFILE = {
     {
       id: "research", title: "연구",
       items: [
-        { title: "연구 a", detail: "", photo: "" },
-        { title: "연구 b", detail: "", photo: "" },
+        { title: "KSP 피지컬 AI: 실물 장치", detail: "서보가 팔로 슬라이드 센서를 움직이는 스로틀 1축", photo: "images/ksp-1.jpg" },
+        { title: "팔과 슬라이드 센서", detail: "3D 프린팅 부품과 서보 조립", photo: "images/ksp-2.jpg" },
+        { title: "시스템 구성 (시각화)", detail: "AI → 컴퓨터 → 아두이노·모터 → 게임 KSP", photo: "images/ksp-3.jpg" },
+        { title: "모터로 밀고 센서로 읽기 (시각화)", detail: "목표값과 센서값의 차이를 줄이는 되먹임 제어", photo: "images/ksp-4.jpg" },
       ],
     },
     {
       id: "training", title: "교육",
       items: [
-        { title: "화낙 로봇 운용 교육 (한국화낙)", detail: "티칭 펜던트 조작, 프로그램 작성, 좌표계 설정", photo: "" },
+        { title: "화낙 로봇 운용 교육 (한국화낙)", detail: "티칭 펜던트 조작, 프로그램 작성, 좌표계 설정", photo: "images/fanuc.jpg" },
       ],
     },
     {
       id: "contest", title: "대회",
       items: [
-        { title: "대회 a", detail: "", photo: "" },
-        { title: "대회 b", detail: "", photo: "" },
+        { title: "2025 지능로봇 Challenge 경진대회 우수상", detail: "", photo: "images/robot-award.jpg" },
       ],
     },
   ],
