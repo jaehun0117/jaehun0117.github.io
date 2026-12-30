@@ -9,13 +9,9 @@ h1, h2, h3, p { margin: 0; }
 .list { gap: 0; }
 .list h2 { margin-bottom: 16px; }
 .list button { font: inherit; background: #fff; border: 1px solid #222; margin-top: -1px; padding: 18px; cursor: pointer; }
-.list button small { display: block; color: #555; }
 .list button[aria-pressed="true"] { background: #222; color: #fff; }
-.list button[aria-pressed="true"] small { color: #ddd; }
 .photo { border: 1px solid #222; aspect-ratio: 1; width: min(100%, 60vh); margin: 0 auto; display: grid; place-items: center; overflow: hidden; }
-.photo.large { width: min(100%, 80vh); }
 .photo img { width: 100%; height: 100%; object-fit: cover; }
-.large img { object-fit: contain; }
 .heading { align-self: center; min-width: min(100%, 420px); }
 .cards { display: grid; gap: 24px; }
 .card { min-height: 160px; display: flex; flex-direction: column; justify-content: center; }
@@ -32,3 +28,11 @@ h1, h2, h3, p { margin: 0; }
 /* 사진과 이름 상자의 폭을 맞춥니다 */
 .column:has(> .photo) { width: min(100%, 60vh); justify-self: center; }
 .column > .photo { width: 100%; }
+/* 활동 화면 오른쪽: 사진 위, 설명 아래 */
+.panel { border: 1px solid #222; padding: 24px; display: flex; flex-direction: column; justify-content: space-between; gap: 24px; min-height: 60vh; min-width: 0; text-align: center; }
+.grid { display: grid; gap: 4px; margin: auto 0; }
+.grid.many { grid-template-columns: 1fr 1fr; }
+.grid a { display: block; min-width: 0; }
+.grid img { display: block; width: 100%; max-height: 60vh; object-fit: contain; }
+.grid.many img { aspect-ratio: 16 / 9; }
+.panel p { word-break: keep-all; }

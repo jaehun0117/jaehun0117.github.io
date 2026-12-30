@@ -62,22 +62,36 @@ for (const a of PROFILE.activities) {
 }
 screen("three", el("h2", "box heading", "내 활동"), links);
 
-// 4~6. 활동별 목록과 사진
+// 4~6. 활동별 목록, 오른쪽에 사진(위)과 설명(아래)
 for (const a of PROFILE.activities) {
   const list = el("div", "list");
-  const view = el("div", "photo large");
+  const panel = el("div", "panel");
   const buttons = a.items.map((item) => {
     const button = el("button", "", item.title);
     button.type = "button";
-    if (item.detail) button.append(el("small", "", item.detail));
     button.addEventListener("click", () => select(item, button));
     return button;
   });
   function select(item, button) {
     for (const b of buttons) b.setAttribute("aria-pressed", String(b === button));
-    setPhoto(view, item.photo, item.title);
+    const photos = (item.photos || []).slice(0, 4);
+    const grid = el("div", photos.length > 1 ? "grid many" : "grid");
+    // 사진을 누르면 원본이 새 창에서 크게 열립니다
+    for (const src of photos) {
+      const link = el("a");
+      link.href = src;
+      link.target = "_blank";
+      link.rel = "noopener";
+      const img = el("img");
+      img.src = src;
+      img.alt = item.title;
+      link.append(img);
+      grid.append(link);
+    }
+    if (!photos.length) grid.append(el("span", "", `${item.title} 사진`));
+    panel.replaceChildren(grid, el("p", "", item.text));
   }
   list.append(el("h2", "", a.title), ...buttons);
-  screen("two", list, view).id = a.id;
+  screen("two", list, panel).id = a.id;
   if (a.items.length) select(a.items[0], buttons[0]);
 }

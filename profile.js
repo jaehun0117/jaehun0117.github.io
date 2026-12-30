@@ -13,27 +13,36 @@ const PROFILE = {
     { title: "AI", text: "블라블라" },
   ],
 
-  // 항목은 { title, detail, photo } 형태로 원하는 만큼 추가하세요
+  // 항목 하나: { title: "제목", photos: ["images/a.jpg", ...최대 4장], text: "짧은 설명" }
   activities: [
     {
       id: "research", title: "연구",
       items: [
-        { title: "KSP 피지컬 AI: 실물 장치", detail: "서보가 팔로 슬라이드 센서를 움직이는 스로틀 1축", photo: "images/ksp-1.jpg" },
-        { title: "팔과 슬라이드 센서", detail: "3D 프린팅 부품과 서보 조립", photo: "images/ksp-2.jpg" },
-        { title: "시스템 구성 (시각화)", detail: "AI → 컴퓨터 → 아두이노·모터 → 게임 KSP", photo: "images/ksp-3.jpg" },
-        { title: "모터로 밀고 센서로 읽기 (시각화)", detail: "목표값과 센서값의 차이를 줄이는 되먹임 제어", photo: "images/ksp-4.jpg" },
+        {
+          title: "KSP 피지컬 AI",
+          photos: ["images/ksp-1.jpg", "images/ksp-2.jpg", "images/ksp-3.jpg", "images/ksp-4.jpg"],
+          text: "AI가 정한 목표를 따라 서보가 슬라이드를 밀어 게임(KSP) 로켓의 스로틀을 조종합니다. 아래 두 그림은 시각화입니다.",
+        },
       ],
     },
     {
       id: "training", title: "교육",
       items: [
-        { title: "화낙 로봇 운용 교육 (한국화낙)", detail: "티칭 펜던트 조작, 프로그램 작성, 좌표계 설정", photo: "images/fanuc.jpg" },
+        {
+          title: "화낙 로봇 운용 교육 (한국화낙)",
+          photos: ["images/fanuc.jpg"],
+          text: "티칭 펜던트 조작, 프로그램 작성, 좌표계 설정",
+        },
       ],
     },
     {
       id: "contest", title: "대회",
       items: [
-        { title: "2025 지능로봇 Challenge 경진대회 우수상", detail: "", photo: "images/robot-award.jpg" },
+        {
+          title: "2025 지능로봇 Challenge 경진대회 우수상",
+          photos: ["images/robot-award.jpg"],
+          text: "2025 지능로봇 Challenge 경진대회에서 우수상을 받았습니다.",
+        },
       ],
     },
   ],
